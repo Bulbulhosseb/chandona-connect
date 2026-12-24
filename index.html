@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#171027">
+<title>CHANDONA CONNECT</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+  background: #171027;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  overflow-x: hidden;
+}
+
+.background {
+  position: fixed;
+  inset: 0;
+  background:
+    linear-gradient(135deg,rgba(15,8,30,.88),rgba(40,15,65,.76)),
+    url("college-building.jpg") center/cover no-repeat;
+  z-index: -1;
+}
+
+.container {
+  width: 100%;
+  max-width: 420px;
+  text-align: center;
+}
+
+.logo {
+  width: 105px;
+  height: 105px;
+  object-fit: contain;
+  background: white;
+  padding: 6px;
+  border-radius: 50%;
+  margin-bottom: 18px;
+  box-shadow: 0 0 35px #9878df55;
+}
+
+h1 {
+  font-size: 27px;
+  letter-spacing: 1.5px;
+  margin-bottom: 8px;
+}
+
+.tagline {
+  color: #c7b2f5;
+  font-size: 14px;
+  margin-bottom: 30px;
+}
+
+.card {
+  padding: 30px 23px;
+  border: 1px solid #ffffff35;
+  border-radius: 25px;
+  background: rgba(255,255,255,.10);
+  backdrop-filter: blur(18px);
+  box-shadow: 0 20px 60px #0005;
+}
+
+.card h2 {
+  font-size: 21px;
+  margin-bottom: 12px;
+}
+
+.card p {
+  color: #ddd4ed;
+  font-size: 14px;
+  line-height: 1.6;
+  margin-bottom: 25px;
+}
+
+.buttons {
+  display: flex;
+  gap: 13px;
+}
+
+button {
+  flex: 1;
+  border: none;
+  padding: 16px 10px;
+  border-radius: 13px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: .2s;
+}
+
+.yes {
+  background: linear-gradient(135deg,#9878df,#6542b5);
+  color: white;
+}
+
+.no {
+  background: #ffffff18;
+  color: white;
+  border: 1px solid #ffffff40;
+}
+
+button:active {
+  transform: scale(.96);
+}
+
+#message {
+  margin-top: 20px;
+  color: #f4c5ff;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.footer {
+  margin-top: 25px;
+  font-size: 12px;
+  color: #c9bddb;
+}
+</style>
+</head>
+
+<body>
+
+<div class="background"></div>
+
+<main class="container">
+
+  <img
+    src="college-logo.jpg"
+    class="logo"
+    alt="College Logo"
+  >
+
+  <h1>CHANDONA CONNECT</h1>
+  <div class="tagline">CONNECT • CHAT • SHARE</div>
+
+  <section class="card">
+    <h2>Welcome to Our Community</h2>
+
+    <p>
+      Are you a student of Chandona School & College?
+    </p>
+
+    <div class="buttons">
+      <button class="yes" onclick="enterCommunity()">
+        YES
+      </button>
+
+      <button class="no" onclick="denyEntry()">
+        NO
+      </button>
+    </div>
+
+    <div id="message"></div>
+  </section>
+
+  <div class="footer">
+    CHANDONA CONNECT © 2026
+  </div>
+
+</main>
+
+<script>
+function enterCommunity() {
+  document.getElementById("message").textContent =
+    "Welcome! Your student declaration has been received. Community access will be available soon.";
+}
+
+function denyEntry() {
+  document.getElementById("message").textContent =
+    "Sorry, this community is exclusively for Chandona School & College students.";
+}
+</script>
+
+</body>
+</html>
